@@ -99,7 +99,30 @@
       "viewProject": "View Project",
       "viewCode": "View Code"
     },
+    "badges": {
+      "live": "Live",
+      "offline": "Not available online"
+    },
     "items": {
+      "altivia-tattoo": {
+        "summary": "Website for a tattoo studio in Getafe, with a gallery, WhatsApp enquiries and a contact form, in three languages.",
+        "description": "Website for a tattoo studio in Getafe. It includes a gallery, a Google Maps location, services that open WhatsApp with a personalized message to ask about each one, and a contact form that sends messages to the studio's email. It is available in Spanish, English and Polish. I handled the design, iterated with the client to fit their needs, and the frontend development. I connected the contact form to Resend and deployed the site on Cloudflare. I worked alongside another developer, who took care of the deployment pipeline, Cloudinary and SEO.",
+        "challenges": [
+          "Connecting the contact form to Resend so messages reach the studio's email.",
+          "Deploying the site on Cloudflare."
+        ],
+        "solutions": [
+          "Integrated Resend into the contact form so every message is sent straight to the studio's email.",
+          "Deployed the site on Cloudflare, coordinating with the other developer, who handled the deployment pipeline.",
+          "Iterated the design with the client until it fit their needs."
+        ],
+        "learnings": [
+          "Integrating an email service into a real form.",
+          "Taking a website to production with Cloudflare.",
+          "Working with a real client and iterating the design based on their feedback.",
+          "Splitting the work with another developer on the same project."
+        ]
+      },
       "visitas-virtuales": {
         "summary": "Virtual tour platform for educational centers, built as a Full Stack Developer at Master D.",
         "description": "A web platform that lets educational centers offer interactive virtual tours of their facilities. I worked on the React and TypeScript frontend, the integration between Unity (C#) and the web, and a Points of Interest (POI) editor in Unity used to configure the virtual environments. Built in a remote team using GitHub, Jira and agile methodology.",
@@ -118,6 +141,18 @@
           "Building internal tools that make content easier to manage.",
           "Working effectively in a remote agile team."
         ]
+      },
+      "pacientes-veterinaria": {
+        "summary": "App to register and manage the patients of a veterinary clinic.",
+        "description": "App to manage a veterinary clinic's patients: you can add, edit and delete them. Global state is handled with Zustand and saved in localStorage. The form is validated with React Hook Form and every action shows a notification. Training project."
+      },
+      "control-gastos": {
+        "summary": "App to plan a monthly budget and keep track of expenses.",
+        "description": "Lets you set a budget, add, edit and delete expenses, filter them by category and see how much is left on a circular chart. Each expense can be swiped to edit or delete it. Global state is handled with Context API and useReducer, and data is saved in localStorage. Training project."
+      },
+      "guitarla": {
+        "summary": "Online guitar store with a shopping cart, migrated from JavaScript to TypeScript.",
+        "description": "Guitar store with a shopping cart: add products, change quantities (1 to 5 per product), remove them and empty the cart, which is saved in localStorage. I migrated it from JavaScript to TypeScript and moved state management to useReducer. Training project."
       }
     }
   },

@@ -99,7 +99,30 @@
       "viewProject": "Ver proyecto",
       "viewCode": "Ver código"
     },
+    "badges": {
+      "live": "En producción",
+      "offline": "No disponible online"
+    },
     "items": {
+      "altivia-tattoo": {
+        "summary": "Web para un estudio de tatuaje en Getafe, con galería, consultas por WhatsApp y formulario de contacto, en tres idiomas.",
+        "description": "Web para un estudio de tatuaje en Getafe. Tiene galería, ubicación con Google Maps, servicios que abren WhatsApp con un mensaje personalizado para consultar cada uno y un formulario de contacto que envía los mensajes al correo del estudio. Está en español, inglés y polaco. Me encargué del diseño, iterado con el cliente para adaptarlo a sus necesidades, y del desarrollo del frontend. Conecté el formulario con Resend y desplegué la web en Cloudflare. Trabajé junto a otro desarrollador, que se ocupó del pipeline de despliegue, Cloudinary y el SEO.",
+        "challenges": [
+          "Conectar el formulario de contacto con Resend para que los mensajes lleguen al correo del estudio.",
+          "Desplegar la web en Cloudflare."
+        ],
+        "solutions": [
+          "Integré Resend en el formulario de contacto para que cada mensaje se envíe directamente al correo del estudio.",
+          "Desplegué la web en Cloudflare, coordinándome con el otro desarrollador, que se encargaba del pipeline de despliegue.",
+          "Iteré el diseño con el cliente hasta adaptarlo a sus necesidades."
+        ],
+        "learnings": [
+          "Integrar un servicio de envío de emails en un formulario real.",
+          "Poner una web en producción con Cloudflare.",
+          "Trabajar con un cliente real e iterar el diseño a partir de su feedback.",
+          "Repartir el trabajo con otro desarrollador en el mismo proyecto."
+        ]
+      },
       "visitas-virtuales": {
         "summary": "Plataforma de visitas virtuales para centros educativos, desarrollada como Desarrolladora Full Stack en Master D.",
         "description": "Plataforma web que permite a centros educativos ofrecer visitas virtuales interactivas de sus instalaciones. Trabajé en el frontend con React y TypeScript, en la integración entre Unity (C#) y la web, y en un editor de Puntos de Interés (POI) en Unity para configurar los entornos virtuales. Desarrollada en un equipo remoto con GitHub, Jira y metodología ágil.",
@@ -118,6 +141,18 @@
           "Crear herramientas internas que facilitan la gestión de contenido.",
           "Trabajar de forma eficaz en un equipo ágil remoto."
         ]
+      },
+      "pacientes-veterinaria": {
+        "summary": "Aplicación para registrar y gestionar los pacientes de una clínica veterinaria.",
+        "description": "Aplicación para gestionar los pacientes de una veterinaria: permite añadirlos, editarlos y eliminarlos. El estado global se gestiona con Zustand y se guarda en localStorage. El formulario se valida con React Hook Form y cada acción muestra una notificación. Proyecto de formación."
+      },
+      "control-gastos": {
+        "summary": "Aplicación para planificar un presupuesto mensual y llevar el control de los gastos.",
+        "description": "Permite definir un presupuesto, añadir, editar y eliminar gastos, filtrarlos por categoría y ver en un gráfico circular cuánto queda disponible. Cada gasto se edita o elimina deslizándolo. El estado global se gestiona con Context API y useReducer, y los datos se guardan en localStorage. Proyecto de formación."
+      },
+      "guitarla": {
+        "summary": "Tienda online de guitarras con carrito de compra, migrada de JavaScript a TypeScript.",
+        "description": "Tienda de guitarras con carrito de compra: añadir productos, cambiar la cantidad (de 1 a 5 por producto), eliminarlos y vaciar el carrito, que se guarda en localStorage. La migré de JavaScript a TypeScript y pasé la gestión del estado a useReducer. Proyecto de formación."
       }
     }
   },
