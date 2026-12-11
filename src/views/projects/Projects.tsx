@@ -42,6 +42,8 @@ export function Projects() {
             className={cn(
               "group relative overflow-hidden rounded-2xl border border-border bg-card text-left transition-shadow cursor-pointer",
               accentGlow[project.accent],
+              // Featured: full width, image left / text right on large screens
+              project.featured && "sm:col-span-2 lg:grid lg:grid-cols-5",
             )}
             aria-label={t("projects.openDetails", { title: project.title })}
           >
@@ -51,18 +53,40 @@ export function Projects() {
                 accentBar[project.accent],
               )}
             />
-            <div className="relative aspect-16/10 w-full overflow-hidden">
+            <div
+              className={cn(
+                "relative aspect-16/10 w-full overflow-hidden",
+                project.featured && "lg:col-span-3 lg:aspect-auto lg:min-h-80",
+              )}
+            >
               <img
                 src={project.image || "/placeholder.svg"}
                 alt={t("projects.previewAlt", { title: project.title })}
-                className="object-cover transition-transform duration-500 group-hover:scale-105"
+                className="absolute inset-0 h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-linear-to-t from-card via-transparent to-transparent" />
+              <div
+                className={cn(
+                  "absolute inset-0 bg-linear-to-t from-card via-transparent to-transparent",
+                  project.featured && "lg:bg-linear-to-l",
+                )}
+              />
+              <ProjectStatusBadge project={project} />
             </div>
 
-            <div className="p-5">
+            <div
+              className={cn(
+                "p-5",
+                project.featured &&
+                  "lg:col-span-2 lg:flex lg:flex-col lg:justify-center lg:p-8",
+              )}
+            >
               <div className="flex items-start justify-between gap-3">
-                <h3 className="text-xl font-semibold tracking-tight">
+                <h3
+                  className={cn(
+                    "text-xl font-semibold tracking-tight",
+                    project.featured && "lg:text-2xl",
+                  )}
+                >
                   {project.title}
                 </h3>
                 <span className="font-mono text-xs text-muted-foreground">
@@ -73,7 +97,10 @@ export function Projects() {
                 {t(`projects.items.${project.id}.summary`)}
               </p>
               <div className="mt-4 flex flex-wrap gap-1.5">
-                {project.tech.slice(0, 4).map((tech) => (
+                {(project.featured
+                  ? project.tech
+                  : project.tech.slice(0, 4)
+                ).map((tech) => (
                   <CustomTechChip key={tech} name={tech} />
                 ))}
               </div>
@@ -94,4 +121,31 @@ export function Projects() {
       <ProjectModal project={selected} onClose={() => setSelected(null)} />
     </CustomSection>
   );
+}
+
+// "Live" badge for projects in production, "Not available online" without liveUrl
+function ProjectStatusBadge({ project }: { project: Project }) {
+  const { t } = useTranslation();
+
+  if (project.inProduction) {
+    return (
+      <span className="absolute top-4 left-4 inline-flex items-center gap-2 rounded-full border border-emerald-400/40 bg-black/60 px-3 py-1 text-xs font-medium text-white backdrop-blur-sm">
+        <span className="relative flex h-2 w-2">
+          <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
+          <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
+        </span>
+        {t("projects.badges.live")}
+      </span>
+    );
+  }
+
+  if (!project.liveUrl) {
+    return (
+      <span className="absolute top-4 left-4 inline-flex items-center rounded-full border border-white/15 bg-black/60 px-3 py-1 text-xs font-medium text-white/70 backdrop-blur-sm">
+        {t("projects.badges.offline")}
+      </span>
+    );
+  }
+
+  return null;
 }
