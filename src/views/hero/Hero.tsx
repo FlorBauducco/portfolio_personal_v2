@@ -14,7 +14,7 @@ export const Hero = () => {
       className="relative mx-auto flex min-h-screen w-full max-w-6xl scroll-mt-28 flex-col items-center justify-center px-4 pt-32 pb-20 text-center sm:px-6 sm:pt-44 sm:pb-20"
     >
       <div className="flex flex-col items-center gap-8 md:flex-row md:gap-20">
-        <div className="flex shrink-0 flex-col items-center gap-8">
+        <div className="flex shrink-0 flex-col items-center gap-10">
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
