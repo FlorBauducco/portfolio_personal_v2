@@ -19,7 +19,8 @@ export const About = () => {
         description={t("about.description")}
       />
 
-      <div className="grid auto-rows-fr grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      {/* Equal-height rows only on desktop (bento layout); on mobile each card fits its content */}
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:auto-rows-fr lg:grid-cols-4">
         {aboutCards.map((card, i) => {
           const Icon = card.icon;
           return (
