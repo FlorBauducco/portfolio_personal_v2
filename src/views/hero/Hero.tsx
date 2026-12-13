@@ -12,67 +12,72 @@ export const Hero = () => {
       id="home"
       className="relative mx-auto flex min-h-screen w-full max-w-6xl scroll-mt-28 flex-col items-center justify-center px-4 pt-24 pb-32 text-center sm:px-6 sm:py-32"
     >
-      <motion.div
-        initial={{ opacity: 0, y: 16 }}
-        animate={{ opacity: 1, y: 0 }}
-        whileHover={{ scale: 1.3 }}
-        transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-        className="relative mb-8"
-      >
-        <div className="relative h-28 w-28 overflow-hidden rounded-full border border-border glow-violet sm:h-42 sm:w-42 ">
-          <img
-            src="/avatar5.png"
-            alt={t("hero.avatarAlt")}
-            className="object-cover"
-          />
+      <div className="flex flex-col items-center gap-8 md:flex-row md:gap-20">
+        <div className="flex shrink-0 flex-col items-center gap-4">
+          <motion.div
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            whileHover={{ scale: 1.1 }}
+            transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+          >
+            <motion.img
+              src="/avatar3D.png"
+              alt={t("hero.avatarAlt")}
+              animate={{ y: [0, -15, 0] }}
+              transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+              className="h-56 w-56 object-contain mask-b-from-50% drop-shadow-[0_20px_40px_oklch(0.62_0.2_290/0.25)] md:h-80 md:w-80"
+            />
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+          >
+            <CustomOpenToWorkBadge />
+          </motion.div>
         </div>
-      </motion.div>
 
-      <motion.div
-        initial={{ opacity: 0, y: 12 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5, delay: 0.1 }}
-      >
-        <CustomOpenToWorkBadge />
-      </motion.div>
+        <div className="flex flex-col items-center md:items-start md:text-left">
+          <motion.p
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.18 }}
+            className="font-mono text-sm uppercase tracking-[0.25em] text-muted-foreground"
+          >
+            {t("hero.greeting")}
+          </motion.p>
 
-      <motion.p
-        initial={{ opacity: 0, y: 12 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5, delay: 0.18 }}
-        className="mt-6 font-mono text-sm uppercase tracking-[0.25em] text-muted-foreground"
-      >
-        {t("hero.greeting")}
-      </motion.p>
+          <motion.h1
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.24 }}
+            className="mt-2 text-balance text-5xl font-extrabold tracking-tight sm:text-6xl lg:text-7xl"
+          >
+            <span className="text-gradient">Florencia Bauducco</span>
+          </motion.h1>
 
-      <motion.h1
-        initial={{ opacity: 0, y: 16 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6, delay: 0.24 }}
-        className="mt-2 text-balance text-5xl font-extrabold tracking-tight sm:text-6xl md:text-7xl"
-      >
-        <span className="text-gradient">Florencia Bauducco</span>
-      </motion.h1>
-
-      <motion.p
-        initial={{ opacity: 0, y: 16 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6, delay: 0.3 }}
-        className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground sm:text-xl"
-      >
-        <Trans
-          i18nKey="hero.tagline"
-          components={{
-            highlight: <span className="font-semibold text-foreground" />,
-          }}
-        />
-      </motion.p>
+          <motion.p
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.3 }}
+            className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground sm:text-xl"
+          >
+            <Trans
+              i18nKey="hero.tagline"
+              components={{
+                highlight: <span className="font-semibold text-foreground" />,
+              }}
+            />
+          </motion.p>
+        </div>
+      </div>
 
       <motion.div
         initial={{ opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.36 }}
-        className="mt-9 flex flex-col items-center gap-3 sm:flex-row"
+        className="mt-14 flex flex-col items-center gap-3 sm:flex-row"
       >
         <button
           type="button"
