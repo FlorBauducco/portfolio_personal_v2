@@ -10,22 +10,25 @@ export const Hero = () => {
   return (
     <section
       id="home"
-      className="relative mx-auto flex min-h-screen w-full max-w-6xl scroll-mt-28 flex-col items-center justify-center px-4 pt-24 pb-32 text-center sm:px-6 sm:py-32"
+      // More padding on top than bottom to compensate for the fixed nav
+      className="relative mx-auto flex min-h-screen w-full max-w-6xl scroll-mt-28 flex-col items-center justify-center px-4 pt-32 pb-20 text-center sm:px-6 sm:pt-44 sm:pb-20"
     >
       <div className="flex flex-col items-center gap-8 md:flex-row md:gap-20">
-        <div className="flex shrink-0 flex-col items-center gap-4">
+        <div className="flex shrink-0 flex-col items-center gap-8">
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             whileHover={{ scale: 1.1 }}
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+            // Shadow here, not on the img: the img's mask would cut it into a box
+            className="drop-shadow-[0_20px_40px_oklch(0.62_0.2_290/0.25)]"
           >
             <motion.img
-              src="/avatar3D.png"
+              src="/avatar3D.webp"
               alt={t("hero.avatarAlt")}
               animate={{ y: [0, -15, 0] }}
               transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-              className="h-56 w-56 object-contain mask-b-from-50% drop-shadow-[0_20px_40px_oklch(0.62_0.2_290/0.25)] md:h-80 md:w-80"
+              className="h-56 w-56 object-contain mask-b-from-50% md:h-80 md:w-80"
             />
           </motion.div>
 
@@ -33,6 +36,8 @@ export const Hero = () => {
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.1 }}
+            // Above the avatar so the floating/hover animation never covers it
+            className="relative z-10"
           >
             <CustomOpenToWorkBadge />
           </motion.div>
