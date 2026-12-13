@@ -6,21 +6,26 @@
     "eyebrow": "Skills",
     "title": "Tools & technologies",
     "description": "The stack I reach for, the environment I work in, and the apps that keep my days running.",
+    "count_one": "{{count}} technology",
+    "count_other": "{{count}} technologies",
+    "flipHint": "Click to see ↻",
+    "showAll": "Show all",
+    "hideAll": "Hide all",
     "categories": {
-      "dev-env": {
-        "title": "Development Environment",
+      "frontend": {
+        "title": "Frontend",
+        "subtitle": "Interfaces"
+      },
+      "backend": {
+        "title": "Backend & Data",
+        "subtitle": "Server & databases"
+      },
+      "tools": {
+        "title": "Tools",
         "subtitle": "Where the work happens"
       },
-      "cli": {
-        "title": "CLI",
-        "subtitle": "Keyboard first"
-      },
-      "stack": {
-        "title": "Tech Stack",
-        "subtitle": "Frontend · Backend · Database"
-      },
-      "daily": {
-        "title": "Daily Apps",
+      "apps": {
+        "title": "Apps & AI",
         "subtitle": "Collaboration & flow"
       }
     }
