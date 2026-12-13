@@ -1,8 +1,8 @@
 import {
   Code2,
-  Terminal,
-  Layers,
-  AppWindow,
+  Database,
+  Wrench,
+  Sparkles,
   type LucideIcon,
 } from "lucide-react";
 import type { IconType } from "react-icons";
@@ -18,8 +18,6 @@ import {
   SiGit,
   SiGithub,
   SiPostman,
-  SiGnubash,
-  SiNpm,
   SiPnpm,
   SiVite,
   SiNotion,
@@ -45,39 +43,25 @@ export interface SkillCategory {
   skills: Skill[];
 }
 
+// To add a technology, add one line to its category's `skills` list
 export const skillCategories: SkillCategory[] = [
   {
-    id: "dev-env",
+    id: "frontend",
     icon: Code2,
     accent: "violet",
-    skills: [
-      { name: "VS Code", icon: VscVscode, color: "#0098FF" },
-      { name: "Git", icon: SiGit, color: "#F05032" },
-      { name: "GitHub", icon: SiGithub, color: "#E5E7EB" },
-      { name: "Postman", icon: SiPostman, color: "#FF6C37" },
-    ],
-  },
-  {
-    id: "cli",
-    icon: Terminal,
-    accent: "blue",
-    skills: [
-      { name: "Bash", icon: SiGnubash, color: "#4EAA25" },
-      { name: "Terminal", icon: VscTerminal, color: "#E5E7EB" },
-      { name: "npm", icon: SiNpm, color: "#CB3837" },
-      { name: "pnpm", icon: SiPnpm, color: "#F69220" },
-      { name: "Vite", icon: SiVite, color: "#646CFF" },
-    ],
-  },
-  {
-    id: "stack",
-    icon: Layers,
-    accent: "cyan",
     skills: [
       { name: "React", icon: SiReact, color: "#61DAFB" },
       { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
       { name: "JavaScript", icon: SiJavascript, color: "#F7DF1E" },
       { name: "Tailwind", icon: SiTailwindcss, color: "#06B6D4" },
+      { name: "Vite", icon: SiVite, color: "#646CFF" },
+    ],
+  },
+  {
+    id: "backend",
+    icon: Database,
+    accent: "blue",
+    skills: [
       { name: "Node.js", icon: SiNodedotjs, color: "#5FA04E" },
       { name: "Express", icon: SiExpress, color: "#E5E7EB" },
       { name: "PostgreSQL", icon: SiPostgresql, color: "#4169E1" },
@@ -85,8 +69,21 @@ export const skillCategories: SkillCategory[] = [
     ],
   },
   {
-    id: "daily",
-    icon: AppWindow,
+    id: "tools",
+    icon: Wrench,
+    accent: "cyan",
+    skills: [
+      { name: "VS Code", icon: VscVscode, color: "#0098FF" },
+      { name: "Git", icon: SiGit, color: "#F05032" },
+      { name: "GitHub", icon: SiGithub, color: "#E5E7EB" },
+      { name: "Postman", icon: SiPostman, color: "#FF6C37" },
+      { name: "Terminal", icon: VscTerminal, color: "#E5E7EB" },
+      { name: "pnpm", icon: SiPnpm, color: "#F69220" },
+    ],
+  },
+  {
+    id: "apps",
+    icon: Sparkles,
     accent: "violet",
     skills: [
       { name: "Notion", icon: SiNotion, color: "#E5E7EB" },
