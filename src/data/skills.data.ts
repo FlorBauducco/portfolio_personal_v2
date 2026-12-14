@@ -10,6 +10,8 @@ import {
   SiReact,
   SiTypescript,
   SiJavascript,
+  SiHtml5,
+  SiCss,
   SiTailwindcss,
   SiNodedotjs,
   SiExpress,
@@ -18,6 +20,8 @@ import {
   SiGit,
   SiGithub,
   SiPostman,
+  SiDocker,
+  SiUnity,
   SiPnpm,
   SiVite,
   SiNotion,
@@ -28,6 +32,7 @@ import {
   SiClaude,
   SiOpenai,
 } from "react-icons/si";
+import { TbSql } from "react-icons/tb";
 import { VscVscode, VscTerminal } from "react-icons/vsc";
 
 export interface Skill {
@@ -53,6 +58,8 @@ export const skillCategories: SkillCategory[] = [
       { name: "React", icon: SiReact, color: "#61DAFB" },
       { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
       { name: "JavaScript", icon: SiJavascript, color: "#F7DF1E" },
+      { name: "HTML5", icon: SiHtml5, color: "#E34F26" },
+      { name: "CSS3", icon: SiCss, color: "#1572B6" },
       { name: "Tailwind", icon: SiTailwindcss, color: "#06B6D4" },
       { name: "Vite", icon: SiVite, color: "#646CFF" },
     ],
@@ -64,6 +71,7 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       { name: "Node.js", icon: SiNodedotjs, color: "#5FA04E" },
       { name: "Express", icon: SiExpress, color: "#E5E7EB" },
+      { name: "SQL", icon: TbSql, color: "#E5E7EB" },
       { name: "PostgreSQL", icon: SiPostgresql, color: "#4169E1" },
       { name: "MongoDB", icon: SiMongodb, color: "#47A248" },
     ],
@@ -77,6 +85,8 @@ export const skillCategories: SkillCategory[] = [
       { name: "Git", icon: SiGit, color: "#F05032" },
       { name: "GitHub", icon: SiGithub, color: "#E5E7EB" },
       { name: "Postman", icon: SiPostman, color: "#FF6C37" },
+      { name: "Docker", icon: SiDocker, color: "#2496ED" },
+      { name: "Unity", icon: SiUnity, color: "#E5E7EB" },
       { name: "Terminal", icon: VscTerminal, color: "#E5E7EB" },
       { name: "pnpm", icon: SiPnpm, color: "#F69220" },
     ],
