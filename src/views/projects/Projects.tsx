@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
-import { ArrowUpRight, Code2 } from "lucide-react";
+import { ArrowUpRight, Code2, GraduationCap } from "lucide-react";
 import {
   CustomSection,
   CustomSectionHeading,
@@ -123,29 +123,40 @@ export function Projects() {
   );
 }
 
-// "Live" badge for projects in production, "Not available online" without liveUrl
+// Badges over the card image: "Live" (inProduction), "Training" (training)
+// and "Not available online" (no liveUrl)
 function ProjectStatusBadge({ project }: { project: Project }) {
   const { t } = useTranslation();
 
-  if (project.inProduction) {
-    return (
-      <span className="absolute top-4 left-4 inline-flex items-center gap-2 rounded-full border border-emerald-400/40 bg-black/60 px-3 py-1 text-xs font-medium text-white backdrop-blur-sm">
-        <span className="relative flex h-2 w-2">
-          <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
-          <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
+  const showOffline = !project.liveUrl;
+  if (!project.inProduction && !project.training && !showOffline) return null;
+
+  // Several badges can show at once (e.g. a training project without a demo)
+  return (
+    <span className="absolute top-4 left-4 flex flex-wrap gap-2">
+      {project.inProduction && (
+        <span className={cn(badgeClass, "gap-2 border-emerald-400/40 text-white")}>
+          <span className="relative flex h-2 w-2">
+            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
+            <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
+          </span>
+          {t("projects.badges.live")}
         </span>
-        {t("projects.badges.live")}
-      </span>
-    );
-  }
-
-  if (!project.liveUrl) {
-    return (
-      <span className="absolute top-4 left-4 inline-flex items-center rounded-full border border-white/15 bg-black/60 px-3 py-1 text-xs font-medium text-white/70 backdrop-blur-sm">
-        {t("projects.badges.offline")}
-      </span>
-    );
-  }
-
-  return null;
+      )}
+      {project.training && (
+        <span className={cn(badgeClass, "gap-1.5 border-sky-400/40 text-white")}>
+          <GraduationCap className="h-3.5 w-3.5 text-sky-300" aria-hidden="true" />
+          {t("projects.badges.training")}
+        </span>
+      )}
+      {showOffline && (
+        <span className={cn(badgeClass, "border-white/15 text-white/70")}>
+          {t("projects.badges.offline")}
+        </span>
+      )}
+    </span>
+  );
 }
+
+const badgeClass =
+  "inline-flex items-center rounded-full border bg-black/60 px-3 py-1 text-xs font-medium backdrop-blur-sm";

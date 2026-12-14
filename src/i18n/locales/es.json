@@ -106,7 +106,8 @@
     },
     "badges": {
       "live": "En producción",
-      "offline": "No disponible online"
+      "offline": "No disponible online",
+      "training": "Formación"
     },
     "items": {
       "altivia-tattoo": {
@@ -149,15 +150,15 @@
       },
       "pacientes-veterinaria": {
         "summary": "Aplicación para registrar y gestionar los pacientes de una clínica veterinaria.",
-        "description": "Aplicación para gestionar los pacientes de una veterinaria: permite añadirlos, editarlos y eliminarlos. El estado global se gestiona con Zustand y se guarda en localStorage. El formulario se valida con React Hook Form y cada acción muestra una notificación. Proyecto de formación."
+        "description": "Aplicación para gestionar los pacientes de una veterinaria: permite añadirlos, editarlos y eliminarlos. El estado global se gestiona con Zustand y se guarda en localStorage. El formulario se valida con React Hook Form y cada acción muestra una notificación."
       },
       "control-gastos": {
         "summary": "Aplicación para planificar un presupuesto mensual y llevar el control de los gastos.",
-        "description": "Permite definir un presupuesto, añadir, editar y eliminar gastos, filtrarlos por categoría y ver en un gráfico circular cuánto queda disponible. Cada gasto se edita o elimina deslizándolo. El estado global se gestiona con Context API y useReducer, y los datos se guardan en localStorage. Proyecto de formación."
+        "description": "Permite definir un presupuesto, añadir, editar y eliminar gastos, filtrarlos por categoría y ver en un gráfico circular cuánto queda disponible. Cada gasto se edita o elimina deslizándolo. El estado global se gestiona con Context API y useReducer, y los datos se guardan en localStorage."
       },
       "guitarla": {
         "summary": "Tienda online de guitarras con carrito de compra, migrada de JavaScript a TypeScript.",
-        "description": "Tienda de guitarras con carrito de compra: añadir productos, cambiar la cantidad (de 1 a 5 por producto), eliminarlos y vaciar el carrito, que se guarda en localStorage. La migré de JavaScript a TypeScript y pasé la gestión del estado a useReducer. Proyecto de formación."
+        "description": "Tienda de guitarras con carrito de compra: añadir productos, cambiar la cantidad (de 1 a 5 por producto), eliminarlos y vaciar el carrito, que se guarda en localStorage. La migré de JavaScript a TypeScript y pasé la gestión del estado a useReducer."
       }
     }
   },
