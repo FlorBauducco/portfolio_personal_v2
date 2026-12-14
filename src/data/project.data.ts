@@ -9,6 +9,8 @@ export interface Project {
   featured?: boolean;
   // Shows the "Live" badge on the card
   inProduction?: boolean;
+  // Shows the "Training" badge on the card
+  training?: boolean;
   liveUrl?: string;
   codeUrl?: string;
 }
@@ -48,6 +50,7 @@ export const projects: Project[] = [
     tech: ["React", "TypeScript", "Zustand", "React Hook Form", "Tailwind"],
     image: "/projects/pacientes-veterinaria.webp",
     accent: "cyan",
+    training: true,
     liveUrl: "https://pacientes-veterinaria-five.vercel.app/",
     codeUrl: "https://github.com/FlorBauducco/pacientes-veterinaria",
   },
@@ -65,6 +68,7 @@ export const projects: Project[] = [
     ],
     image: "/projects/control-gastos.webp",
     accent: "rose",
+    training: true,
     liveUrl: "https://control-gastos-ten-khaki.vercel.app/",
     codeUrl: "https://github.com/FlorBauducco/control-gastos",
   },
@@ -75,6 +79,7 @@ export const projects: Project[] = [
     tech: ["React", "TypeScript", "useReducer"],
     image: "/projects/guitarla.webp",
     accent: "violet",
+    training: true,
     liveUrl: "https://guitarla-ts-eight.vercel.app/",
     codeUrl: "https://github.com/FlorBauducco/guitarla-ts",
   },

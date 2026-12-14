@@ -106,7 +106,8 @@
     },
     "badges": {
       "live": "Live",
-      "offline": "Not available online"
+      "offline": "Not available online",
+      "training": "Training"
     },
     "items": {
       "altivia-tattoo": {
@@ -149,15 +150,15 @@
       },
       "pacientes-veterinaria": {
         "summary": "App to register and manage the patients of a veterinary clinic.",
-        "description": "App to manage a veterinary clinic's patients: you can add, edit and delete them. Global state is handled with Zustand and saved in localStorage. The form is validated with React Hook Form and every action shows a notification. Training project."
+        "description": "App to manage a veterinary clinic's patients: you can add, edit and delete them. Global state is handled with Zustand and saved in localStorage. The form is validated with React Hook Form and every action shows a notification."
       },
       "control-gastos": {
         "summary": "App to plan a monthly budget and keep track of expenses.",
-        "description": "Lets you set a budget, add, edit and delete expenses, filter them by category and see how much is left on a circular chart. Each expense can be swiped to edit or delete it. Global state is handled with Context API and useReducer, and data is saved in localStorage. Training project."
+        "description": "Lets you set a budget, add, edit and delete expenses, filter them by category and see how much is left on a circular chart. Each expense can be swiped to edit or delete it. Global state is handled with Context API and useReducer, and data is saved in localStorage."
       },
       "guitarla": {
         "summary": "Online guitar store with a shopping cart, migrated from JavaScript to TypeScript.",
-        "description": "Guitar store with a shopping cart: add products, change quantities (1 to 5 per product), remove them and empty the cart, which is saved in localStorage. I migrated it from JavaScript to TypeScript and moved state management to useReducer. Training project."
+        "description": "Guitar store with a shopping cart: add products, change quantities (1 to 5 per product), remove them and empty the cart, which is saved in localStorage. I migrated it from JavaScript to TypeScript and moved state management to useReducer."
       }
     }
   },
