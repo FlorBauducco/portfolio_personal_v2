@@ -61,15 +61,15 @@
     "cards": {
       "who": {
         "title": "Who I am",
-        "body": "I'm Florencia, a Junior Full Stack Developer based in Madrid. I made the leap into tech after discovering how much I love turning ideas into things people can actually use."
+        "body": "I'm Flor, a Multiplatform Application Developer graduate. I made the leap into tech after discovering how much I love turning ideas into things people can actually use."
       },
       "passion": {
         "title": "My passion for tech",
         "body": "I enjoy every part of the process: clean code, thoughtful UX, and the small details that make a product feel right."
       },
       "learning": {
-        "title": "Currently learning",
-        "body": "Diving deeper into system design, testing, and how to build powerful apps in the AI era. Always stepping out of my comfort zone."
+        "title": "Always learning",
+        "body": "Diving deeper into system design, testing, and how to build powerful apps in the AI era. Stepping out of my comfort zone."
       },
       "goals": {
         "title": "Professional goals",
@@ -81,7 +81,7 @@
       },
       "fun": {
         "title": "Off the keyboard",
-        "body": "Working out, reading a good book and specialty Argentinian mate, and always with an idea in mind for my next side project."
+        "body": "Working out, reading a good book, a good specialty Argentinian mate, and always an idea in mind for my next project."
       }
     },
     "basedIn": "Based in",
@@ -110,8 +110,8 @@
     },
     "items": {
       "altivia-tattoo": {
-        "summary": "Website for a tattoo studio in Getafe, with a gallery, WhatsApp enquiries and a contact form, in three languages.",
-        "description": "Website for a tattoo studio in Getafe. It includes a gallery, a Google Maps location, services that open WhatsApp with a personalized message to ask about each one, and a contact form that sends messages to the studio's email. It is available in Spanish, English and Polish. I handled the design, iterated with the client to fit their needs, and the frontend development. I connected the contact form to Resend and deployed the site on Cloudflare. I worked alongside another developer, who took care of the deployment pipeline, Cloudinary and SEO.",
+        "summary": "Website for a tattoo studio in Madrid, with a gallery, WhatsApp enquiries and a contact form, in three languages.",
+        "description": "Website for a tattoo studio in Madrid. It includes a gallery, a Google Maps location, services that open WhatsApp with a personalized message to ask about each one, and a contact form that sends messages to the studio's email. It is available in Spanish, English and Polish. I handled the design, iterated with the client to fit their needs, and the frontend development. I connected the contact form to Resend and deployed the site on Cloudflare. I worked alongside another developer, who took care of the deployment pipeline, Cloudinary and SEO.",
         "challenges": [
           "Connecting the contact form to Resend so messages reach the studio's email.",
           "Deploying the site on Cloudflare."
@@ -207,7 +207,7 @@
   },
   "contact": {
     "title": "Let's talk",
-    "description": "I'm looking for my next role as a Junior Full Stack Developer. If you think I'd be a good fit for your team, I'd love to hear more.",
+    "description": "I'm open to new opportunities as a Full Stack Developer. If you have a project or a team where I can contribute and keep learning, I'd be happy to talk.",
     "downloadCv": "Download CV",
     "socials": {
       "linkedin": "LinkedIn",

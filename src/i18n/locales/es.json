@@ -61,15 +61,15 @@
     "cards": {
       "who": {
         "title": "Quién soy",
-        "body": "Soy Florencia, Desarrolladora Full Stack Junior en Madrid. Di el salto a la tecnología al descubrir cuánto me gusta convertir las ideas en cosas que la gente pueda usar de verdad."
+        "body": "Soy Flor, graduada como Desarrolladora Multiplataforma. Di el salto a la tecnología al descubrir cuánto me gusta convertir las ideas en cosas que la gente pueda usar de verdad."
       },
       "passion": {
         "title": "Mi pasión por la tecnología",
         "body": "Disfruto de cada parte del proceso: código limpio, una UX cuidada y los pequeños detalles que hacen que un producto funcione bien."
       },
       "learning": {
-        "title": "Aprendiendo ahora",
-        "body": "Profundizando en diseño de sistemas, testing y cómo crear apps potentes en la era de la IA. Siempre saliendo de mi zona de confort."
+        "title": "Siempre aprendiendo",
+        "body": "Profundizando en diseño de sistemas, testing y cómo crear apps potentes en la era de la IA. Saliendo de mi zona de confort."
       },
       "goals": {
         "title": "Objetivos profesionales",
@@ -81,7 +81,7 @@
       },
       "fun": {
         "title": "Lejos del teclado",
-        "body": "Hacer deporte, leer un buen libro y mate argentino de especialidad y siempre con alguna idea en mente para mi próximo proyecto personal."
+        "body": "Hacer deporte, leer un buen libro, un buen mate argentino de especialidad y siempre alguna idea en mente para un próximo proyecto."
       }
     },
     "basedIn": "Ubicada en",
@@ -110,8 +110,8 @@
     },
     "items": {
       "altivia-tattoo": {
-        "summary": "Web para un estudio de tatuaje en Getafe, con galería, consultas por WhatsApp y formulario de contacto, en tres idiomas.",
-        "description": "Web para un estudio de tatuaje en Getafe. Tiene galería, ubicación con Google Maps, servicios que abren WhatsApp con un mensaje personalizado para consultar cada uno y un formulario de contacto que envía los mensajes al correo del estudio. Está en español, inglés y polaco. Me encargué del diseño, iterado con el cliente para adaptarlo a sus necesidades, y del desarrollo del frontend. Conecté el formulario con Resend y desplegué la web en Cloudflare. Trabajé junto a otro desarrollador, que se ocupó del pipeline de despliegue, Cloudinary y el SEO.",
+        "summary": "Web para un estudio de tatuaje en Madrid, con galería, consultas por WhatsApp y formulario de contacto, en tres idiomas.",
+        "description": "Web para un estudio de tatuaje en Madrid. Tiene galería, ubicación con Google Maps, servicios que abren WhatsApp con un mensaje personalizado para consultar cada uno y un formulario de contacto que envía los mensajes al correo del estudio. Está en español, inglés y polaco. Me encargué del diseño, iterado con el cliente para adaptarlo a sus necesidades, y del desarrollo del frontend. Conecté el formulario con Resend y desplegué la web en Cloudflare. Trabajé junto a otro desarrollador, que se ocupó del pipeline de despliegue, Cloudinary y el SEO.",
         "challenges": [
           "Conectar el formulario de contacto con Resend para que los mensajes lleguen al correo del estudio.",
           "Desplegar la web en Cloudflare."
@@ -207,7 +207,7 @@
   },
   "contact": {
     "title": "¿Hablamos?",
-    "description": "Busco mi próximo puesto como Desarrolladora Full Stack Junior. Si crees que encajaría en tu equipo, me encantaría saber más.",
+    "description": "Estoy abierta a nuevas oportunidades como Desarrolladora Full Stack. Si tienes un proyecto o un equipo donde pueda aportar y seguir aprendiendo, estaré encantada de hablar.",
     "downloadCv": "Descargar CV",
     "socials": {
       "linkedin": "LinkedIn",

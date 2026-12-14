@@ -50,7 +50,8 @@ export function CustomSection({ id, children, className }: SectionProps) {
     <section
       id={id}
       className={cn(
-        "mx-auto w-full max-w-6xl scroll-mt-28 px-4 py-20 sm:px-6 sm:py-28",
+        // scroll-mt-4: the top padding already leaves room for the fixed nav
+        "mx-auto w-full max-w-6xl scroll-mt-4 px-4 py-20 sm:px-6 sm:py-28",
         className,
       )}
     >
