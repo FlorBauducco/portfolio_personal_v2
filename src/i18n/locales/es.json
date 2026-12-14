@@ -110,8 +110,8 @@
     },
     "items": {
       "altivia-tattoo": {
-        "summary": "Web para un estudio de tatuaje en Getafe, con galería, consultas por WhatsApp y formulario de contacto, en tres idiomas.",
-        "description": "Web para un estudio de tatuaje en Getafe. Tiene galería, ubicación con Google Maps, servicios que abren WhatsApp con un mensaje personalizado para consultar cada uno y un formulario de contacto que envía los mensajes al correo del estudio. Está en español, inglés y polaco. Me encargué del diseño, iterado con el cliente para adaptarlo a sus necesidades, y del desarrollo del frontend. Conecté el formulario con Resend y desplegué la web en Cloudflare. Trabajé junto a otro desarrollador, que se ocupó del pipeline de despliegue, Cloudinary y el SEO.",
+        "summary": "Web para un estudio de tatuaje en Madrid, con galería, consultas por WhatsApp y formulario de contacto, en tres idiomas.",
+        "description": "Web para un estudio de tatuaje en Madrid. Tiene galería, ubicación con Google Maps, servicios que abren WhatsApp con un mensaje personalizado para consultar cada uno y un formulario de contacto que envía los mensajes al correo del estudio. Está en español, inglés y polaco. Me encargué del diseño, iterado con el cliente para adaptarlo a sus necesidades, y del desarrollo del frontend. Conecté el formulario con Resend y desplegué la web en Cloudflare. Trabajé junto a otro desarrollador, que se ocupó del pipeline de despliegue, Cloudinary y el SEO.",
         "challenges": [
           "Conectar el formulario de contacto con Resend para que los mensajes lleguen al correo del estudio.",
           "Desplegar la web en Cloudflare."
