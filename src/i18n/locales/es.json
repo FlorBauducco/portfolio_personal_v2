@@ -48,7 +48,7 @@
   },
   "hero": {
     "greeting": "Hola, soy",
-    "tagline": "<highlight>Desarrolladora Full Stack</highlight> Junior apasionada por la tecnología, el aprendizaje continuo y la creación de experiencias digitales con sentido.",
+    "tagline": "<highlight>Desarrolladora de Software</highlight> y <highlight>Técnica de Soporte</highlight>, apasionada por la tecnología, el aprendizaje continuo y la creación de experiencias digitales con sentido.",
     "viewProjects": "Ver proyectos",
     "contactMe": "Contáctame",
     "avatarAlt": "Retrato de Florencia Bauducco",
@@ -208,7 +208,7 @@
   },
   "contact": {
     "title": "¿Hablamos?",
-    "description": "Estoy abierta a nuevas oportunidades como Desarrolladora Full Stack. Si tienes un proyecto o un equipo donde pueda aportar y seguir aprendiendo, estaré encantada de hablar.",
+    "description": "Estoy abierta a nuevas oportunidades como Desarrolladora de Software o Técnica de Soporte. Si tienes un proyecto o un equipo donde pueda aportar y seguir aprendiendo, estaré encantada de hablar.",
     "downloadCv": "Descargar CV",
     "socials": {
       "linkedin": "LinkedIn",
@@ -218,6 +218,6 @@
     "footer": "Diseñado y desarrollado por Florencia Bauducco · © {{year}}"
   },
   "meta": {
-    "title": "Florencia Bauducco · Desarrolladora Full Stack"
+    "title": "Florencia Bauducco · Desarrolladora de Software"
   }
 }

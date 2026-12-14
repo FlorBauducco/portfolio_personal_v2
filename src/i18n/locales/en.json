@@ -48,7 +48,7 @@
   },
   "hero": {
     "greeting": "Hi, I'm",
-    "tagline": "Junior <highlight>Full Stack Developer</highlight> passionate about technology, continuous learning, and creating meaningful digital experiences.",
+    "tagline": "<highlight>Software Developer</highlight> and <highlight>Support Technician</highlight>, passionate about technology, continuous learning, and creating meaningful digital experiences.",
     "viewProjects": "View Projects",
     "contactMe": "Contact Me",
     "avatarAlt": "Portrait of Florencia Bauducco",
@@ -208,7 +208,7 @@
   },
   "contact": {
     "title": "Let's talk",
-    "description": "I'm open to new opportunities as a Full Stack Developer. If you have a project or a team where I can contribute and keep learning, I'd be happy to talk.",
+    "description": "I'm open to new opportunities as a Software Developer or Support Technician. If you have a project or a team where I can contribute and keep learning, I'd be happy to talk.",
     "downloadCv": "Download CV",
     "socials": {
       "linkedin": "LinkedIn",
@@ -218,6 +218,6 @@
     "footer": "Designed & built by Florencia Bauducco · © {{year}}"
   },
   "meta": {
-    "title": "Florencia Bauducco · Full Stack Developer"
+    "title": "Florencia Bauducco · Software Developer"
   }
 }
